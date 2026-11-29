@@ -1,0 +1,8 @@
+- id: BF-001
+  title: SSH brute force
+  type: auth_bruteforce
+  source: auth.log
+  threshold: 10
+  window: 60s
+  severity: high
+  attack: T1110

@@ -1,0 +1,117 @@
+# -*- mode: ruby -*-
+# PyHunter lab: one attacker VM + one victim VM on an isolated network.
+#
+# Network layout
+#   - eth0 (NAT)           : only used by Vagrant (ssh + apt during provisioning)
+#   - eth1 (internal net)  : "pyhunter-lab" 192.168.56.0/24, VM <-> VM only,
+#                            NOT reachable from the host or the internet
+#
+#   attacker  192.168.56.10
+#   victim    192.168.56.20
+#
+# Nothing is launched automatically: provisioning only INSTALLS tools.
+# Attacks are run manually (see README / commands you choose).
+
+Vagrant.configure("2") do |config|
+  config.vm.box = "ubuntu/jammy64"   # Ubuntu 22.04 LTS (VirtualBox)
+  config.vm.box_check_update = false
+
+  # Host folder shared with both VMs: copy pcap / auth.log here to analyse on the host.
+  config.vm.synced_folder "./evidence", "/evidence", create: true
+
+  # ---------------------------------------------------------------- victim
+  config.vm.define "victim" do |victim|
+    victim.vm.hostname = "victim"
+    victim.vm.network "private_network",
+      ip: "192.168.56.20",
+      virtualbox__intnet: "pyhunter-lab"
+
+    victim.vm.provider "virtualbox" do |vb|
+      vb.name   = "pyhunter-victim"
+      vb.memory = 1024
+      vb.cpus   = 1
+    end
+
+    victim.vm.provision "shell", inline: <<-SHELL
+      set -euo pipefail
+      export DEBIAN_FRONTEND=noninteractive
+      apt-get update -y
+      apt-get install -y openssh-server tcpdump dnsmasq rsyslog
+
+      # --- SSH: allow password auth so brute force attempts are logged in auth.log
+      cat > /etc/ssh/sshd_config.d/99-lab.conf <<'EOF'
+PasswordAuthentication yes
+KbdInteractiveAuthentication no
+UsePAM yes
+MaxAuthTries 6
+LogLevel VERBOSE
+EOF
+      # Ubuntu cloud images ship a drop-in that disables password auth and
+      # sorts after ours (99-lab.conf), so it wins unless removed.
+      rm -f /etc/ssh/sshd_config.d/50-cloud-init.conf
+      rm -f /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+      systemctl restart ssh
+
+      # --- Lab user with a deliberately weak password (isolated network only!)
+      id labuser &>/dev/null || useradd -m -s /bin/bash labuser
+      echo 'labuser:password123' | chpasswd
+
+      # --- DNS resolver so DNS queries from the attacker are answered/logged
+      cat > /etc/dnsmasq.d/lab.conf <<'EOF'
+listen-address=192.168.56.20
+bind-interfaces
+log-queries
+no-resolv
+address=/evil.test/10.66.66.66
+EOF
+      systemctl disable --now systemd-resolved 2>/dev/null || true
+      systemctl restart dnsmasq
+
+      # --- Make sure auth.log exists (rsyslog)
+      systemctl enable --now rsyslog
+
+      echo "victim ready: sshd, dnsmasq, tcpdump installed (nothing capturing yet)"
+    SHELL
+  end
+
+  # -------------------------------------------------------------- attacker
+  config.vm.define "attacker" do |attacker|
+    attacker.vm.hostname = "attacker"
+    attacker.vm.network "private_network",
+      ip: "192.168.56.10",
+      virtualbox__intnet: "pyhunter-lab"
+
+    attacker.vm.provider "virtualbox" do |vb|
+      vb.name   = "pyhunter-attacker"
+      vb.memory = 1024
+      vb.cpus   = 1
+    end
+
+    attacker.vm.provision "shell", inline: <<-SHELL
+      set -euo pipefail
+      export DEBIAN_FRONTEND=noninteractive
+      apt-get update -y
+      # nmap: port scan | hydra: SSH brute force | dnsutils: dig for DNS queries
+      # python3-scapy: craft custom traffic | netcat: misc | sshpass: scripted ssh
+      apt-get install -y nmap hydra dnsutils python3 python3-scapy netcat-openbsd sshpass
+
+      # --- Small wordlist (the lab password is in it so a brute force can succeed)
+      mkdir -p /home/vagrant/lab
+      cat > /home/vagrant/lab/passwords.txt <<'EOF'
+123456
+password
+admin
+letmein
+qwerty
+welcome
+iloveyou
+root
+toor
+password123
+EOF
+      chown -R vagrant:vagrant /home/vagrant/lab
+
+      echo "attacker ready: nmap, hydra, dig, scapy installed (nothing executed)"
+    SHELL
+  end
+end

@@ -1,0 +1,370 @@
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: new group: name=ubuntu, GID=1001
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: new user: name=ubuntu, UID=1001, GID=1001, home=/home/ubuntu, shell=/bin/bash, from=none
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to group 'adm'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to group 'dialout'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to group 'cdrom'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to group 'floppy'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to group 'sudo'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to group 'audio'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to group 'dip'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to group 'video'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to group 'plugdev'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to group 'netdev'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to group 'lxd'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to shadow group 'adm'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to shadow group 'dialout'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to shadow group 'cdrom'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to shadow group 'floppy'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to shadow group 'sudo'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to shadow group 'audio'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to shadow group 'dip'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to shadow group 'video'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to shadow group 'plugdev'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to shadow group 'netdev'
+Nov 29 10:55:05 ubuntu-jammy useradd[652]: add 'ubuntu' to shadow group 'lxd'
+Nov 29 10:55:05 ubuntu-jammy passwd[660]: password for 'ubuntu' changed by 'root'
+Nov 29 10:55:05 ubuntu-jammy systemd-logind[686]: New seat seat0.
+Nov 29 10:55:05 ubuntu-jammy systemd-logind[686]: Watching system buttons on /dev/input/event0 (Power Button)
+Nov 29 10:55:05 ubuntu-jammy systemd-logind[686]: Watching system buttons on /dev/input/event1 (Sleep Button)
+Nov 29 10:55:05 ubuntu-jammy systemd-logind[686]: Watching system buttons on /dev/input/event2 (AT Translated Set 2 keyboard)
+Nov 29 10:55:05 ubuntu-jammy sshd[774]: Server listening on 0.0.0.0 port 22.
+Nov 29 10:55:05 ubuntu-jammy sshd[774]: Server listening on :: port 22.
+Nov 29 10:55:08 ubuntu-jammy sshd[910]: Accepted publickey for vagrant from 10.0.2.2 port 40764 ssh2: RSA SHA256:1M4RzhMyWuFS/86uPY/ce2prh/dVTHW7iD2RhpquOZA
+Nov 29 10:55:08 ubuntu-jammy sshd[910]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 10:55:08 ubuntu-jammy systemd-logind[686]: New session 1 of user vagrant.
+Nov 29 10:55:08 ubuntu-jammy systemd: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 10:55:09 ubuntu-jammy useradd[1170]: new user: name=lxd, UID=999, GID=100, home=/var/snap/lxd/common/lxd, shell=/bin/false, from=none
+Nov 29 10:55:11 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:11 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:11 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:12 ubuntu-jammy sshd[910]: pam_unix(sshd:session): session closed for user vagrant
+Nov 29 10:55:12 ubuntu-jammy systemd-logind[686]: Session 1 logged out. Waiting for processes to exit.
+Nov 29 10:55:12 ubuntu-jammy systemd-logind[686]: Removed session 1.
+Nov 29 10:55:13 ubuntu-jammy sshd[1590]: Accepted publickey for vagrant from 10.0.2.2 port 60558 ssh2: ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM
+Nov 29 10:55:13 ubuntu-jammy sshd[1590]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 10:55:13 ubuntu-jammy systemd-logind[686]: New session 3 of user vagrant.
+Nov 29 10:55:14 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:14 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:14 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:14 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:14 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:14 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:14 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:14 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:14 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:14 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:14 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:14 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:14 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:14 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:14 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:15 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:15 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:15 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:15 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:15 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:15 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:15 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:15 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:15 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:15 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:15 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:15 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:15 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:15 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:15 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:16 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:16 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:16 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:16 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:16 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:16 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:17 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:17 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:17 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:17 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:17 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:17 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:18 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:18 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:18 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:18 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:18 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:18 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:18 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:18 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:18 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:18 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:18 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:18 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:19 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:19 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:19 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:19 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:19 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:19 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:20 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:20 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:20 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:20 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:20 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:20 ubuntu-jammy sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:55:20 ubuntu-jammy sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/bash -l
+Nov 29 10:55:20 ubuntu-jammy sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 10:55:38 ubuntu-jammy sshd[1569]: Connection reset by 10.0.2.2 port 46694 [preauth]
+Nov 29 10:55:39 victim useradd[2894]: new user: name=dnsmasq, UID=113, GID=65534, home=/var/lib/misc, shell=/usr/sbin/nologin, from=none
+Nov 29 10:55:39 victim usermod[2901]: change user 'dnsmasq' password
+Nov 29 10:55:39 victim chage[2908]: changed password expiry for dnsmasq
+Nov 29 10:55:39 victim chfn[2912]: changed user 'dnsmasq' information
+Nov 29 10:55:40 victim sshd[774]: Received signal 15; terminating.
+Nov 29 10:55:40 victim sshd[3175]: Server listening on 0.0.0.0 port 22.
+Nov 29 10:55:40 victim sshd[3175]: Server listening on :: port 22.
+Nov 29 10:55:42 victim sshd[3175]: Received signal 15; terminating.
+Nov 29 10:55:42 victim sshd[3306]: Server listening on 0.0.0.0 port 22.
+Nov 29 10:55:42 victim sshd[3306]: Server listening on :: port 22.
+Nov 29 10:55:42 victim useradd[3308]: new group: name=labuser, GID=1002
+Nov 29 10:55:42 victim useradd[3308]: new user: name=labuser, UID=1002, GID=1002, home=/home/labuser, shell=/bin/bash, from=none
+Nov 29 10:55:42 victim chpasswd[3317]: pam_unix(chpasswd:chauthtok): password changed for labuser
+Nov 29 10:55:43 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 10:57:34 victim sshd[1590]: pam_unix(sshd:session): session closed for user vagrant
+Nov 29 10:57:34 victim systemd-logind[686]: Session 3 logged out. Waiting for processes to exit.
+Nov 29 10:57:34 victim systemd-logind[686]: Removed session 3.
+Nov 29 10:57:41 victim sshd[3422]: Connection from 10.0.2.2 port 48616 on 10.0.2.15 port 22 rdomain ""
+Nov 29 10:57:41 victim sshd[3422]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 10:57:41 victim sshd[3422]: Postponed publickey for vagrant from 10.0.2.2 port 48616 ssh2 [preauth]
+Nov 29 10:57:41 victim sshd[3422]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 10:57:41 victim sshd[3422]: Accepted publickey for vagrant from 10.0.2.2 port 48616 ssh2: ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM
+Nov 29 10:57:41 victim sshd[3422]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 10:57:41 victim systemd-logind[686]: New session 4 of user vagrant.
+Nov 29 10:57:41 victim sshd[3422]: User child is on pid 3478
+Nov 29 10:57:41 victim sshd[3478]: Starting session: command for vagrant from 10.0.2.2 port 48616 id 0
+Nov 29 10:57:41 victim sshd[3478]: Close session: user vagrant from 10.0.2.2 port 48616 id 0
+Nov 29 10:57:41 victim sshd[3478]: Received disconnect from 10.0.2.2 port 48616:11: disconnected by user
+Nov 29 10:57:41 victim sshd[3478]: Disconnected from user vagrant 10.0.2.2 port 48616
+Nov 29 10:57:41 victim sshd[3422]: pam_unix(sshd:session): session closed for user vagrant
+Nov 29 10:57:41 victim systemd-logind[686]: Session 4 logged out. Waiting for processes to exit.
+Nov 29 10:57:41 victim systemd-logind[686]: Removed session 4.
+Nov 29 11:11:12 victim sshd[3554]: Connection from 10.0.2.2 port 47004 on 10.0.2.15 port 22 rdomain ""
+Nov 29 11:11:12 victim sshd[3554]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:11:12 victim sshd[3554]: Postponed publickey for vagrant from 10.0.2.2 port 47004 ssh2 [preauth]
+Nov 29 11:11:12 victim sshd[3554]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:11:12 victim sshd[3554]: Accepted publickey for vagrant from 10.0.2.2 port 47004 ssh2: ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM
+Nov 29 11:11:12 victim sshd[3554]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 11:11:12 victim systemd-logind[686]: New session 5 of user vagrant.
+Nov 29 11:11:12 victim systemd: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 11:11:12 victim sshd[3554]: User child is on pid 3619
+Nov 29 11:11:12 victim sshd[3619]: Starting session: command on pts/0 for vagrant from 10.0.2.2 port 47004 id 0
+Nov 29 11:11:12 victim sshd[3619]: Received disconnect from 10.0.2.2 port 47004:11: disconnected by user
+Nov 29 11:11:12 victim sshd[3619]: Disconnected from user vagrant 10.0.2.2 port 47004
+Nov 29 11:11:12 victim sshd[3554]: pam_unix(sshd:session): session closed for user vagrant
+Nov 29 11:11:12 victim systemd-logind[686]: Session 5 logged out. Waiting for processes to exit.
+Nov 29 11:11:12 victim systemd-logind[686]: Removed session 5.
+Nov 29 11:14:35 victim sshd[3640]: Connection from 10.0.2.2 port 47900 on 10.0.2.15 port 22 rdomain ""
+Nov 29 11:14:35 victim sshd[3640]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:14:35 victim sshd[3640]: Postponed publickey for vagrant from 10.0.2.2 port 47900 ssh2 [preauth]
+Nov 29 11:14:35 victim sshd[3640]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:14:35 victim sshd[3640]: Accepted publickey for vagrant from 10.0.2.2 port 47900 ssh2: ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM
+Nov 29 11:14:35 victim sshd[3640]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 11:14:35 victim systemd-logind[686]: New session 7 of user vagrant.
+Nov 29 11:14:35 victim systemd: pam_unix(systemd-user:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 11:14:35 victim sshd[3640]: User child is on pid 3704
+Nov 29 11:14:35 victim sshd[3704]: Starting session: shell on pts/0 for vagrant from 10.0.2.2 port 47900 id 0
+Nov 29 11:14:37 victim sudo:  vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/tcpdump -U -i enp0s8 -w /evidence/capture.pcap
+Nov 29 11:14:37 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Nov 29 11:14:45 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:14:53 victim sudo:  vagrant : TTY=pts/0 ; PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/tcpdump -U -i enp0s8 -w /evidence/capture.pcap
+Nov 29 11:14:53 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Nov 29 11:17:01 victim CRON[3741]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Nov 29 11:17:01 victim CRON[3741]: pam_unix(cron:session): session closed for user root
+Nov 29 11:17:45 victim sshd[3704]: Received disconnect from 10.0.2.2 port 47900:11: disconnected by user
+Nov 29 11:17:45 victim sshd[3704]: Disconnected from user vagrant 10.0.2.2 port 47900
+Nov 29 11:17:45 victim sshd[3640]: pam_unix(sshd:session): session closed for user vagrant
+Nov 29 11:17:45 victim systemd-logind[686]: Session 7 logged out. Waiting for processes to exit.
+Nov 29 11:19:06 victim sshd[3759]: Connection from 10.0.2.2 port 55146 on 10.0.2.15 port 22 rdomain ""
+Nov 29 11:19:07 victim sshd[3759]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:19:07 victim sshd[3759]: Postponed publickey for vagrant from 10.0.2.2 port 55146 ssh2 [preauth]
+Nov 29 11:19:07 victim sshd[3759]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:19:07 victim sshd[3759]: Accepted publickey for vagrant from 10.0.2.2 port 55146 ssh2: ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM
+Nov 29 11:19:07 victim sshd[3759]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 11:19:07 victim systemd-logind[686]: New session 10 of user vagrant.
+Nov 29 11:19:07 victim sshd[3759]: User child is on pid 3815
+Nov 29 11:19:07 victim sshd[3815]: Starting session: shell on pts/2 for vagrant from 10.0.2.2 port 55146 id 0
+Nov 29 11:20:33 victim sudo:  vagrant : TTY=pts/2 ; PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/nohup tcpdump -U -i enp0s8 -w /evidence/capture.pcap
+Nov 29 11:20:33 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Nov 29 11:21:01 victim sshd[3899]: Connection from 10.0.2.2 port 34998 on 10.0.2.15 port 22 rdomain ""
+Nov 29 11:21:01 victim sshd[3899]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:21:01 victim sshd[3899]: Postponed publickey for vagrant from 10.0.2.2 port 34998 ssh2 [preauth]
+Nov 29 11:21:01 victim sshd[3899]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:21:01 victim sshd[3899]: Accepted publickey for vagrant from 10.0.2.2 port 34998 ssh2: ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM
+Nov 29 11:21:01 victim sshd[3899]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 11:21:01 victim systemd-logind[686]: New session 11 of user vagrant.
+Nov 29 11:21:01 victim sshd[3899]: User child is on pid 3955
+Nov 29 11:21:01 victim sshd[3955]: Starting session: command for vagrant from 10.0.2.2 port 34998 id 0
+Nov 29 11:21:04 victim sshd[3955]: Received disconnect from 10.0.2.2 port 34998:11: disconnected by user
+Nov 29 11:21:04 victim sshd[3955]: Disconnected from user vagrant 10.0.2.2 port 34998
+Nov 29 11:21:04 victim sshd[3899]: pam_unix(sshd:session): session closed for user vagrant
+Nov 29 11:21:04 victim systemd-logind[686]: Session 11 logged out. Waiting for processes to exit.
+Nov 29 11:21:04 victim systemd-logind[686]: Removed session 11.
+Nov 29 11:21:31 victim sudo:  vagrant : TTY=pts/2 ; PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/pkill -INT tcpdump
+Nov 29 11:21:31 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Nov 29 11:21:31 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:21:31 victim systemd-logind[686]: Removed session 7.
+Nov 29 11:21:31 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:21:31 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:22:07 victim sudo:  vagrant : TTY=pts/2 ; PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/rm -f /evidence/capture.pcap
+Nov 29 11:22:07 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Nov 29 11:22:07 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:22:14 victim sudo:  vagrant : TTY=pts/2 ; PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/nohup tcpdump -U -i enp0s8 -w /evidence/capture.pcap
+Nov 29 11:22:14 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Nov 29 11:27:42 victim sudo:  vagrant : TTY=pts/2 ; PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/wc -l /var/log/auth.log
+Nov 29 11:27:42 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Nov 29 11:27:42 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:28:28 victim sshd[4067]: Connection from 10.0.2.2 port 39020 on 10.0.2.15 port 22 rdomain ""
+Nov 29 11:28:28 victim sshd[4067]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:28:28 victim sshd[4067]: Postponed publickey for vagrant from 10.0.2.2 port 39020 ssh2 [preauth]
+Nov 29 11:28:28 victim sshd[4067]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:28:28 victim sshd[4067]: Accepted publickey for vagrant from 10.0.2.2 port 39020 ssh2: ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM
+Nov 29 11:28:28 victim sshd[4067]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 11:28:28 victim systemd-logind[686]: New session 12 of user vagrant.
+Nov 29 11:28:28 victim sshd[4067]: User child is on pid 4123
+Nov 29 11:28:28 victim sshd[4123]: Starting session: command for vagrant from 10.0.2.2 port 39020 id 0
+Nov 29 11:28:28 victim sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/wc -l /var/log/auth.log
+Nov 29 11:28:28 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 11:28:28 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:28:28 victim sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/grep -c 'Failed password' /var/log/auth.log
+Nov 29 11:28:28 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 11:28:28 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:28:28 victim sshd[4123]: Received disconnect from 10.0.2.2 port 39020:11: disconnected by user
+Nov 29 11:28:28 victim sshd[4123]: Disconnected from user vagrant 10.0.2.2 port 39020
+Nov 29 11:28:28 victim sshd[4067]: pam_unix(sshd:session): session closed for user vagrant
+Nov 29 11:28:28 victim systemd-logind[686]: Session 12 logged out. Waiting for processes to exit.
+Nov 29 11:28:28 victim systemd-logind[686]: Removed session 12.
+Nov 29 11:36:33 victim sshd[4177]: Connection from 192.168.56.10 port 46486 on 192.168.56.20 port 22 rdomain ""
+Nov 29 11:36:33 victim sshd[4177]: Invalid user labuesr from 192.168.56.10 port 46486
+Nov 29 11:36:33 victim sshd[4177]: Received disconnect from 192.168.56.10 port 46486:11: Bye Bye [preauth]
+Nov 29 11:36:33 victim sshd[4177]: Disconnected from invalid user labuesr 192.168.56.10 port 46486 [preauth]
+Nov 29 11:37:20 victim sshd[4185]: Connection from 10.0.2.2 port 57628 on 10.0.2.15 port 22 rdomain ""
+Nov 29 11:37:20 victim sshd[4185]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:37:20 victim sshd[4185]: Postponed publickey for vagrant from 10.0.2.2 port 57628 ssh2 [preauth]
+Nov 29 11:37:20 victim sshd[4185]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:37:20 victim sshd[4185]: Accepted publickey for vagrant from 10.0.2.2 port 57628 ssh2: ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM
+Nov 29 11:37:20 victim sshd[4185]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 11:37:20 victim systemd-logind[686]: New session 13 of user vagrant.
+Nov 29 11:37:21 victim sshd[4185]: User child is on pid 4241
+Nov 29 11:37:21 victim sshd[4241]: Starting session: command for vagrant from 10.0.2.2 port 57628 id 0
+Nov 29 11:37:21 victim sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/sbin/sshd -T
+Nov 29 11:37:21 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 11:37:21 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:37:21 victim sshd[4241]: Received disconnect from 10.0.2.2 port 57628:11: disconnected by user
+Nov 29 11:37:21 victim sshd[4241]: Disconnected from user vagrant 10.0.2.2 port 57628
+Nov 29 11:37:21 victim sshd[4185]: pam_unix(sshd:session): session closed for user vagrant
+Nov 29 11:37:21 victim systemd-logind[686]: Session 13 logged out. Waiting for processes to exit.
+Nov 29 11:37:21 victim systemd-logind[686]: Removed session 13.
+Nov 29 11:38:22 victim sudo:  vagrant : TTY=pts/2 ; PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/rm /etc/ssh/sshd_config.d/60-cloudimg-settings.conf
+Nov 29 11:38:22 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Nov 29 11:38:22 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:38:36 victim sudo:  vagrant : TTY=pts/2 ; PWD=/home/vagrant ; USER=root ; COMMAND=/usr/sbin/sshd -T
+Nov 29 11:38:36 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Nov 29 11:38:36 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:38:45 victim sudo:  vagrant : TTY=pts/2 ; PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/systemctl restart ssh
+Nov 29 11:38:45 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by vagrant(uid=1000)
+Nov 29 11:38:45 victim sshd[3306]: Received signal 15; terminating.
+Nov 29 11:38:45 victim sshd[4312]: Server listening on 0.0.0.0 port 22.
+Nov 29 11:38:45 victim sshd[4312]: Server listening on :: port 22.
+Nov 29 11:38:45 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:39:06 victim sshd[4316]: Connection from 192.168.56.10 port 57138 on 192.168.56.20 port 22 rdomain ""
+Nov 29 11:39:06 victim sshd[4316]: Invalid user labuesr from 192.168.56.10 port 57138
+Nov 29 11:39:06 victim sshd[4316]: Received disconnect from 192.168.56.10 port 57138:11: Bye Bye [preauth]
+Nov 29 11:39:06 victim sshd[4316]: Disconnected from invalid user labuesr 192.168.56.10 port 57138 [preauth]
+Nov 29 11:39:06 victim sshd[4321]: Connection from 192.168.56.10 port 34800 on 192.168.56.20 port 22 rdomain ""
+Nov 29 11:39:06 victim sshd[4320]: Connection from 192.168.56.10 port 34784 on 192.168.56.20 port 22 rdomain ""
+Nov 29 11:39:06 victim sshd[4319]: Connection from 192.168.56.10 port 34776 on 192.168.56.20 port 22 rdomain ""
+Nov 29 11:39:06 victim sshd[4318]: Connection from 192.168.56.10 port 34770 on 192.168.56.20 port 22 rdomain ""
+Nov 29 11:39:06 victim sshd[4320]: Invalid user labuesr from 192.168.56.10 port 34784
+Nov 29 11:39:06 victim sshd[4321]: Invalid user labuesr from 192.168.56.10 port 34800
+Nov 29 11:39:06 victim sshd[4319]: Invalid user labuesr from 192.168.56.10 port 34776
+Nov 29 11:39:06 victim sshd[4318]: Invalid user labuesr from 192.168.56.10 port 34770
+Nov 29 11:39:06 victim sshd[4321]: pam_unix(sshd:auth): check pass; user unknown
+Nov 29 11:39:06 victim sshd[4321]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10 
+Nov 29 11:39:06 victim sshd[4319]: pam_unix(sshd:auth): check pass; user unknown
+Nov 29 11:39:06 victim sshd[4319]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10 
+Nov 29 11:39:06 victim sshd[4320]: pam_unix(sshd:auth): check pass; user unknown
+Nov 29 11:39:06 victim sshd[4320]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10 
+Nov 29 11:39:06 victim sshd[4318]: pam_unix(sshd:auth): check pass; user unknown
+Nov 29 11:39:06 victim sshd[4318]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10 
+Nov 29 11:39:08 victim sshd[4321]: Failed password for invalid user labuesr from 192.168.56.10 port 34800 ssh2
+Nov 29 11:39:08 victim sshd[4320]: Failed password for invalid user labuesr from 192.168.56.10 port 34784 ssh2
+Nov 29 11:39:08 victim sshd[4318]: Failed password for invalid user labuesr from 192.168.56.10 port 34770 ssh2
+Nov 29 11:39:08 victim sshd[4319]: Failed password for invalid user labuesr from 192.168.56.10 port 34776 ssh2
+Nov 29 11:39:08 victim sshd[4321]: pam_unix(sshd:auth): check pass; user unknown
+Nov 29 11:39:08 victim sshd[4318]: pam_unix(sshd:auth): check pass; user unknown
+Nov 29 11:39:08 victim sshd[4320]: pam_unix(sshd:auth): check pass; user unknown
+Nov 29 11:39:08 victim sshd[4319]: pam_unix(sshd:auth): check pass; user unknown
+Nov 29 11:39:10 victim sshd[4321]: Failed password for invalid user labuesr from 192.168.56.10 port 34800 ssh2
+Nov 29 11:39:10 victim sshd[4320]: Failed password for invalid user labuesr from 192.168.56.10 port 34784 ssh2
+Nov 29 11:39:10 victim sshd[4318]: Failed password for invalid user labuesr from 192.168.56.10 port 34770 ssh2
+Nov 29 11:39:10 victim sshd[4319]: Failed password for invalid user labuesr from 192.168.56.10 port 34776 ssh2
+Nov 29 11:39:11 victim sshd[4321]: pam_unix(sshd:auth): check pass; user unknown
+Nov 29 11:39:11 victim sshd[4318]: pam_unix(sshd:auth): check pass; user unknown
+Nov 29 11:39:11 victim sshd[4319]: Connection closed by invalid user labuesr 192.168.56.10 port 34776 [preauth]
+Nov 29 11:39:11 victim sshd[4319]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10 
+Nov 29 11:39:11 victim sshd[4320]: Connection closed by invalid user labuesr 192.168.56.10 port 34784 [preauth]
+Nov 29 11:39:11 victim sshd[4320]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10 
+Nov 29 11:39:13 victim sshd[4321]: Failed password for invalid user labuesr from 192.168.56.10 port 34800 ssh2
+Nov 29 11:39:13 victim sshd[4318]: Failed password for invalid user labuesr from 192.168.56.10 port 34770 ssh2
+Nov 29 11:39:15 victim sshd[4321]: Connection closed by invalid user labuesr 192.168.56.10 port 34800 [preauth]
+Nov 29 11:39:15 victim sshd[4321]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10 
+Nov 29 11:39:15 victim sshd[4318]: Connection closed by invalid user labuesr 192.168.56.10 port 34770 [preauth]
+Nov 29 11:39:15 victim sshd[4318]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10 
+Nov 29 11:40:55 victim sshd[4361]: Connection from 192.168.56.10 port 47292 on 192.168.56.20 port 22 rdomain ""
+Nov 29 11:40:55 victim sshd[4361]: Received disconnect from 192.168.56.10 port 47292:11: Bye Bye [preauth]
+Nov 29 11:40:55 victim sshd[4361]: Disconnected from authenticating user labuser 192.168.56.10 port 47292 [preauth]
+Nov 29 11:40:55 victim sshd[4365]: Connection from 192.168.56.10 port 47330 on 192.168.56.20 port 22 rdomain ""
+Nov 29 11:40:55 victim sshd[4363]: Connection from 192.168.56.10 port 47308 on 192.168.56.20 port 22 rdomain ""
+Nov 29 11:40:55 victim sshd[4364]: Connection from 192.168.56.10 port 47324 on 192.168.56.20 port 22 rdomain ""
+Nov 29 11:40:55 victim sshd[4366]: Connection from 192.168.56.10 port 47334 on 192.168.56.20 port 22 rdomain ""
+Nov 29 11:40:55 victim sshd[4363]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10  user=labuser
+Nov 29 11:40:55 victim sshd[4364]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10  user=labuser
+Nov 29 11:40:55 victim sshd[4365]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10  user=labuser
+Nov 29 11:40:55 victim sshd[4366]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10  user=labuser
+Nov 29 11:40:57 victim sshd[4364]: Failed password for labuser from 192.168.56.10 port 47324 ssh2
+Nov 29 11:40:57 victim sshd[4363]: Failed password for labuser from 192.168.56.10 port 47308 ssh2
+Nov 29 11:40:57 victim sshd[4366]: Failed password for labuser from 192.168.56.10 port 47334 ssh2
+Nov 29 11:40:57 victim sshd[4365]: Failed password for labuser from 192.168.56.10 port 47330 ssh2
+Nov 29 11:40:59 victim sshd[4365]: Failed password for labuser from 192.168.56.10 port 47330 ssh2
+Nov 29 11:40:59 victim sshd[4363]: Failed password for labuser from 192.168.56.10 port 47308 ssh2
+Nov 29 11:40:59 victim sshd[4366]: Failed password for labuser from 192.168.56.10 port 47334 ssh2
+Nov 29 11:40:59 victim sshd[4364]: Failed password for labuser from 192.168.56.10 port 47324 ssh2
+Nov 29 11:41:01 victim sshd[4363]: Connection closed by authenticating user labuser 192.168.56.10 port 47308 [preauth]
+Nov 29 11:41:01 victim sshd[4363]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10  user=labuser
+Nov 29 11:41:01 victim sshd[4364]: Connection closed by authenticating user labuser 192.168.56.10 port 47324 [preauth]
+Nov 29 11:41:01 victim sshd[4364]: PAM 1 more authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10  user=labuser
+Nov 29 11:41:01 victim sshd[4366]: Accepted password for labuser from 192.168.56.10 port 47334 ssh2
+Nov 29 11:41:01 victim sshd[4366]: pam_unix(sshd:session): session opened for user labuser(uid=1002) by (uid=0)
+Nov 29 11:41:01 victim systemd-logind[686]: New session 14 of user labuser.
+Nov 29 11:41:01 victim systemd: pam_unix(systemd-user:session): session opened for user labuser(uid=1002) by (uid=0)
+Nov 29 11:41:02 victim sshd[4366]: User child is on pid 4434
+Nov 29 11:41:02 victim sshd[4434]: Connection closed by 192.168.56.10 port 47334
+Nov 29 11:41:02 victim sshd[4434]: Transferred: sent 2404, received 1364 bytes
+Nov 29 11:41:02 victim sshd[4434]: Closing connection to 192.168.56.10 port 47334
+Nov 29 11:41:02 victim sshd[4366]: pam_unix(sshd:session): session closed for user labuser
+Nov 29 11:41:02 victim systemd-logind[686]: Session 14 logged out. Waiting for processes to exit.
+Nov 29 11:41:02 victim systemd-logind[686]: Removed session 14.
+Nov 29 11:41:03 victim sshd[4365]: Failed password for labuser from 192.168.56.10 port 47330 ssh2
+Nov 29 11:41:03 victim sshd[4365]: Connection closed by authenticating user labuser 192.168.56.10 port 47330 [preauth]
+Nov 29 11:41:03 victim sshd[4365]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.56.10  user=labuser
+Nov 29 11:51:21 victim sshd[4491]: Connection from 10.0.2.2 port 40726 on 10.0.2.15 port 22 rdomain ""
+Nov 29 11:51:21 victim sshd[4491]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:51:21 victim sshd[4491]: Postponed publickey for vagrant from 10.0.2.2 port 40726 ssh2 [preauth]
+Nov 29 11:51:21 victim sshd[4491]: Accepted key ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM found at /home/vagrant/.ssh/authorized_keys:1
+Nov 29 11:51:21 victim sshd[4491]: Accepted publickey for vagrant from 10.0.2.2 port 40726 ssh2: ED25519 SHA256:s/e47sB0CC0M6MG1gONxvSXnUDa6kBv+3ntrqIGwLuM
+Nov 29 11:51:21 victim sshd[4491]: pam_unix(sshd:session): session opened for user vagrant(uid=1000) by (uid=0)
+Nov 29 11:51:21 victim systemd-logind[686]: New session 16 of user vagrant.
+Nov 29 11:51:21 victim sshd[4491]: User child is on pid 4547
+Nov 29 11:51:21 victim sshd[4547]: Starting session: command for vagrant from 10.0.2.2 port 40726 id 0
+Nov 29 11:51:21 victim sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/pkill -INT tcpdump
+Nov 29 11:51:21 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+Nov 29 11:51:21 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:51:21 victim sudo: pam_unix(sudo:session): session closed for user root
+Nov 29 11:51:23 victim sudo:  vagrant : PWD=/home/vagrant ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /evidence/auth.log
+Nov 29 11:51:23 victim sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)

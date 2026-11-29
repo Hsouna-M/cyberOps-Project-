@@ -1,0 +1,9 @@
+- id: DNS-001
+  title: Suspicious high-entropy DNS query (possible tunneling/DGA)
+  type: dns_entropy
+  source: pcap
+  entropy_threshold: 3.0
+  min_label_length: 8
+  strip_suffix: evil.test
+  severity: medium
+  attack: T1071.004

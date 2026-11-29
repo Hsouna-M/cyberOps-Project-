@@ -1,0 +1,27 @@
+[project]
+name = "pyhunter"
+version = "0.1.0"
+description = "PCAP and log analysis tool with Threat Intelligence enrichment (CyberOps project 2)"
+requires-python = ">=3.10"
+dependencies = [
+    "scapy>=2.5",
+    "PyYAML>=6.0",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.4"]
+
+[project.scripts]
+pyhunter = "pyhunter.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

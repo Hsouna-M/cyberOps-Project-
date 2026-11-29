@@ -1,0 +1,4 @@
+start before the nmape: Sun Nov 29 11:31:04 UTC 2026
+
+dns: start=Sun Nov 29 11:48:59 UTC 2026 end=Sun Nov 29 11:49:21 UTC 2026
+  15x dig @192.168.56.20 <random12>.evil.test +short -> all resolved to 10.66.66.66

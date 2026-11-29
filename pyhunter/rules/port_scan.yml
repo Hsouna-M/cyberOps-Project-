@@ -1,0 +1,8 @@
+- id: PS-001
+  title: TCP port scan
+  type: port_scan
+  source: pcap
+  distinct_ports_threshold: 10
+  window: 10s
+  severity: medium
+  attack: T1046

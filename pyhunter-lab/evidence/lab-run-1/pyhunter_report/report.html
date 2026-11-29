@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PyHunter report</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; margin: 2rem; color: #1a1a2e; }
+  h1 { margin-bottom: 0.2rem; }
+  .meta { color: #555; margin-bottom: 1.5rem; }
+  table { border-collapse: collapse; width: 100%; margin-bottom: 2rem; }
+  th, td { border: 1px solid #ddd; padding: 0.5rem 0.75rem; text-align: left; vertical-align: top; }
+  th { background: #1e293b; color: white; }
+  tr:nth-child(even) { background: #f8fafc; }
+  .severity { color: white; padding: 0.1rem 0.5rem; border-radius: 4px; font-weight: bold; }
+  .evidence { font-family: monospace; font-size: 0.85em; white-space: pre-wrap; max-height: 150px; overflow-y: auto; }
+  .empty { color: #888; font-style: italic; }
+</style>
+</head>
+<body>
+<h1>PyHunter analysis report</h1>
+<div class="meta"><b>generated_at:</b> 2026-11-29T12:16:52.715743+00:00 &middot; <b>pcap:</b> ../pyhunter-lab/evidence/lab-run-1/capture.pcap &middot; <b>authlog:</b> ../pyhunter-lab/evidence/lab-run-1/auth.log &middot; <b>rules_dir:</b> rules &middot; <b>rule_count:</b> 3 &middot; <b>event_count:</b> 1046 &middot; <b>offline_mode:</b> True</div>
+<h2>Findings (3)</h2>
+<table>
+<tr><th>Rule</th><th>Title</th><th>ATT&amp;CK</th><th>Entity</th><th>Window</th><th>Count</th><th>Indicators (VT)</th><th>Evidence</th></tr>
+<tr>
+  <td>BF-001<br><span class="severity" style="background:#c2410c">HIGH</span></td>
+  <td>SSH brute force</td>
+  <td>T1110</td>
+  <td>192.168.56.10</td>
+  <td>2026-11-29T11:39:08+00:00<br>to<br>2026-11-29T11:39:13+00:00</td>
+  <td>10</td>
+  <td>ip: 192.168.56.10<br><small>192.168.56.10: {&#x27;indicator&#x27;: &#x27;192.168.56.10&#x27;, &#x27;kind&#x27;: &#x27;ip&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}</small></td>
+  <td class="evidence">Nov 29 11:39:08 victim sshd[4321]: Failed password for invalid user labuesr from 192.168.56.10 port 34800 ssh2
+Nov 29 11:39:08 victim sshd[4320]: Failed password for invalid user labuesr from 192.168.56.10 port 34784 ssh2
+Nov 29 11:39:08 victim sshd[4318]: Failed password for invalid user labuesr from 192.168.56.10 port 34770 ssh2
+Nov 29 11:39:08 victim sshd[4319]: Failed password for invalid user labuesr from 192.168.56.10 port 34776 ssh2
+Nov 29 11:39:10 victim sshd[4321]: Failed password for invalid user labuesr from 192.168.56.10 port 34800 ssh2
+Nov 29 11:39:10 victim sshd[4320]: Failed password for invalid user labuesr from 192.168.56.10 port 34784 ssh2
+Nov 29 11:39:10 victim sshd[4318]: Failed password for invalid user labuesr from 192.168.56.10 port 34770 ssh2
+Nov 29 11:39:10 victim sshd[4319]: Failed password for invalid user labuesr from 192.168.56.10 port 34776 ssh2
+Nov 29 11:39:13 victim sshd[4321]: Failed password for invalid user labuesr from 192.168.56.10 port 34800 ssh2
+Nov 29 11:39:13 victim sshd[4318]: Failed password for invalid user labuesr from 192.168.56.10 port 34770 ssh2</td>
+</tr><tr>
+  <td>DNS-001<br><span class="severity" style="background:#b45309">MEDIUM</span></td>
+  <td>Suspicious high-entropy DNS query (possible tunneling/DGA)</td>
+  <td>T1071.004</td>
+  <td>192.168.56.10</td>
+  <td>2026-11-29T11:49:11.234660+00:00<br>to<br>2026-11-29T11:49:15.886731+00:00</td>
+  <td>15</td>
+  <td>domain: 1xoip7kt0wsq.evil.test<br>domain: 4b057jl4frg3.evil.test<br>domain: 7ufd4pdhcbl7.evil.test<br>domain: aryf5l4snvle.evil.test<br>domain: i5dkmnue6551.evil.test<br>domain: icuy53pf6kls.evil.test<br>domain: ik5icz6nlidd.evil.test<br>domain: nghxbe1ya3j1.evil.test<br>domain: qhejc70a4yxj.evil.test<br>domain: uhqawcco3hlx.evil.test<br>domain: vo4puet2mokx.evil.test<br>domain: w0qjkav9twrx.evil.test<br>domain: wjrlzmz40enl.evil.test<br>domain: wxk8tyvm04s1.evil.test<br>domain: zkw24tyjrlzp.evil.test<br><small>1xoip7kt0wsq.evil.test: {&#x27;indicator&#x27;: &#x27;1xoip7kt0wsq.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>4b057jl4frg3.evil.test: {&#x27;indicator&#x27;: &#x27;4b057jl4frg3.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>7ufd4pdhcbl7.evil.test: {&#x27;indicator&#x27;: &#x27;7ufd4pdhcbl7.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>aryf5l4snvle.evil.test: {&#x27;indicator&#x27;: &#x27;aryf5l4snvle.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>i5dkmnue6551.evil.test: {&#x27;indicator&#x27;: &#x27;i5dkmnue6551.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>icuy53pf6kls.evil.test: {&#x27;indicator&#x27;: &#x27;icuy53pf6kls.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>ik5icz6nlidd.evil.test: {&#x27;indicator&#x27;: &#x27;ik5icz6nlidd.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>nghxbe1ya3j1.evil.test: {&#x27;indicator&#x27;: &#x27;nghxbe1ya3j1.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>qhejc70a4yxj.evil.test: {&#x27;indicator&#x27;: &#x27;qhejc70a4yxj.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>uhqawcco3hlx.evil.test: {&#x27;indicator&#x27;: &#x27;uhqawcco3hlx.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>vo4puet2mokx.evil.test: {&#x27;indicator&#x27;: &#x27;vo4puet2mokx.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>w0qjkav9twrx.evil.test: {&#x27;indicator&#x27;: &#x27;w0qjkav9twrx.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>wjrlzmz40enl.evil.test: {&#x27;indicator&#x27;: &#x27;wjrlzmz40enl.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>wxk8tyvm04s1.evil.test: {&#x27;indicator&#x27;: &#x27;wxk8tyvm04s1.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}<br>zkw24tyjrlzp.evil.test: {&#x27;indicator&#x27;: &#x27;zkw24tyjrlzp.evil.test&#x27;, &#x27;kind&#x27;: &#x27;domain&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}</small></td>
+  <td class="evidence">DNS query wxk8tyvm04s1.evil.test from 192.168.56.10
+DNS query 7ufd4pdhcbl7.evil.test from 192.168.56.10
+DNS query i5dkmnue6551.evil.test from 192.168.56.10
+DNS query zkw24tyjrlzp.evil.test from 192.168.56.10
+DNS query w0qjkav9twrx.evil.test from 192.168.56.10
+DNS query uhqawcco3hlx.evil.test from 192.168.56.10
+DNS query vo4puet2mokx.evil.test from 192.168.56.10
+DNS query icuy53pf6kls.evil.test from 192.168.56.10
+DNS query 4b057jl4frg3.evil.test from 192.168.56.10
+DNS query aryf5l4snvle.evil.test from 192.168.56.10
+DNS query qhejc70a4yxj.evil.test from 192.168.56.10
+DNS query nghxbe1ya3j1.evil.test from 192.168.56.10
+DNS query wjrlzmz40enl.evil.test from 192.168.56.10
+DNS query ik5icz6nlidd.evil.test from 192.168.56.10
+DNS query 1xoip7kt0wsq.evil.test from 192.168.56.10</td>
+</tr><tr>
+  <td>PS-001<br><span class="severity" style="background:#b45309">MEDIUM</span></td>
+  <td>TCP port scan</td>
+  <td>T1046</td>
+  <td>192.168.56.10</td>
+  <td>2026-11-29T11:32:25.844524+00:00<br>to<br>2026-11-29T11:32:25.870396+00:00</td>
+  <td>1000</td>
+  <td>ip: 192.168.56.10<br><small>192.168.56.10: {&#x27;indicator&#x27;: &#x27;192.168.56.10&#x27;, &#x27;kind&#x27;: &#x27;ip&#x27;, &#x27;status&#x27;: &#x27;not_enriched&#x27;, &#x27;reason&#x27;: &#x27;offline mode (no cache entry, no API key, or --offline set)&#x27;}</small></td>
+  <td class="evidence">192.168.56.10:57395 -&gt; 192.168.56.20:111 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:993 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:110 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:135 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:587 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:443 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:25 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:445 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:80 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:143 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:199 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:53 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:21 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:995 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:139 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:256 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:23 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:554 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:113 [SYN]
+192.168.56.10:57395 -&gt; 192.168.56.20:22 [SYN]</td>
+</tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,283 @@
+{
+  "meta": {
+    "generated_at": "2026-11-29T12:16:52.715743+00:00",
+    "pcap": "../pyhunter-lab/evidence/lab-run-1/capture.pcap",
+    "authlog": "../pyhunter-lab/evidence/lab-run-1/auth.log",
+    "rules_dir": "rules",
+    "rule_count": 3,
+    "event_count": 1046,
+    "offline_mode": true
+  },
+  "findings": [
+    {
+      "rule_id": "BF-001",
+      "title": "SSH brute force",
+      "severity": "high",
+      "attack": "T1110",
+      "entity": "192.168.56.10",
+      "first_seen": "2026-11-29T11:39:08+00:00",
+      "last_seen": "2026-11-29T11:39:13+00:00",
+      "count": 10,
+      "evidence": [
+        "Nov 29 11:39:08 victim sshd[4321]: Failed password for invalid user labuesr from 192.168.56.10 port 34800 ssh2",
+        "Nov 29 11:39:08 victim sshd[4320]: Failed password for invalid user labuesr from 192.168.56.10 port 34784 ssh2",
+        "Nov 29 11:39:08 victim sshd[4318]: Failed password for invalid user labuesr from 192.168.56.10 port 34770 ssh2",
+        "Nov 29 11:39:08 victim sshd[4319]: Failed password for invalid user labuesr from 192.168.56.10 port 34776 ssh2",
+        "Nov 29 11:39:10 victim sshd[4321]: Failed password for invalid user labuesr from 192.168.56.10 port 34800 ssh2",
+        "Nov 29 11:39:10 victim sshd[4320]: Failed password for invalid user labuesr from 192.168.56.10 port 34784 ssh2",
+        "Nov 29 11:39:10 victim sshd[4318]: Failed password for invalid user labuesr from 192.168.56.10 port 34770 ssh2",
+        "Nov 29 11:39:10 victim sshd[4319]: Failed password for invalid user labuesr from 192.168.56.10 port 34776 ssh2",
+        "Nov 29 11:39:13 victim sshd[4321]: Failed password for invalid user labuesr from 192.168.56.10 port 34800 ssh2",
+        "Nov 29 11:39:13 victim sshd[4318]: Failed password for invalid user labuesr from 192.168.56.10 port 34770 ssh2"
+      ],
+      "indicators": {
+        "ip": [
+          "192.168.56.10"
+        ]
+      },
+      "details": {
+        "target_users": [
+          "labuesr"
+        ],
+        "credential_compromise": false,
+        "compromise_ts": null
+      }
+    },
+    {
+      "rule_id": "DNS-001",
+      "title": "Suspicious high-entropy DNS query (possible tunneling/DGA)",
+      "severity": "medium",
+      "attack": "T1071.004",
+      "entity": "192.168.56.10",
+      "first_seen": "2026-11-29T11:49:11.234660+00:00",
+      "last_seen": "2026-11-29T11:49:15.886731+00:00",
+      "count": 15,
+      "evidence": [
+        "DNS query wxk8tyvm04s1.evil.test from 192.168.56.10",
+        "DNS query 7ufd4pdhcbl7.evil.test from 192.168.56.10",
+        "DNS query i5dkmnue6551.evil.test from 192.168.56.10",
+        "DNS query zkw24tyjrlzp.evil.test from 192.168.56.10",
+        "DNS query w0qjkav9twrx.evil.test from 192.168.56.10",
+        "DNS query uhqawcco3hlx.evil.test from 192.168.56.10",
+        "DNS query vo4puet2mokx.evil.test from 192.168.56.10",
+        "DNS query icuy53pf6kls.evil.test from 192.168.56.10",
+        "DNS query 4b057jl4frg3.evil.test from 192.168.56.10",
+        "DNS query aryf5l4snvle.evil.test from 192.168.56.10",
+        "DNS query qhejc70a4yxj.evil.test from 192.168.56.10",
+        "DNS query nghxbe1ya3j1.evil.test from 192.168.56.10",
+        "DNS query wjrlzmz40enl.evil.test from 192.168.56.10",
+        "DNS query ik5icz6nlidd.evil.test from 192.168.56.10",
+        "DNS query 1xoip7kt0wsq.evil.test from 192.168.56.10"
+      ],
+      "indicators": {
+        "domain": [
+          "1xoip7kt0wsq.evil.test",
+          "4b057jl4frg3.evil.test",
+          "7ufd4pdhcbl7.evil.test",
+          "aryf5l4snvle.evil.test",
+          "i5dkmnue6551.evil.test",
+          "icuy53pf6kls.evil.test",
+          "ik5icz6nlidd.evil.test",
+          "nghxbe1ya3j1.evil.test",
+          "qhejc70a4yxj.evil.test",
+          "uhqawcco3hlx.evil.test",
+          "vo4puet2mokx.evil.test",
+          "w0qjkav9twrx.evil.test",
+          "wjrlzmz40enl.evil.test",
+          "wxk8tyvm04s1.evil.test",
+          "zkw24tyjrlzp.evil.test"
+        ]
+      },
+      "details": {}
+    },
+    {
+      "rule_id": "PS-001",
+      "title": "TCP port scan",
+      "severity": "medium",
+      "attack": "T1046",
+      "entity": "192.168.56.10",
+      "first_seen": "2026-11-29T11:32:25.844524+00:00",
+      "last_seen": "2026-11-29T11:32:25.870396+00:00",
+      "count": 1000,
+      "evidence": [
+        "192.168.56.10:57395 -> 192.168.56.20:111 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:993 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:110 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:135 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:587 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:443 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:25 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:445 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:80 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:143 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:199 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:53 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:21 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:995 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:139 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:256 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:23 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:554 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:113 [SYN]",
+        "192.168.56.10:57395 -> 192.168.56.20:22 [SYN]"
+      ],
+      "indicators": {
+        "ip": [
+          "192.168.56.10"
+        ]
+      },
+      "details": {
+        "distinct_ports": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ]
+      }
+    }
+  ],
+  "enrichment": {
+    "ip:192.168.56.10": {
+      "indicator": "192.168.56.10",
+      "kind": "ip",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:1xoip7kt0wsq.evil.test": {
+      "indicator": "1xoip7kt0wsq.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:4b057jl4frg3.evil.test": {
+      "indicator": "4b057jl4frg3.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:7ufd4pdhcbl7.evil.test": {
+      "indicator": "7ufd4pdhcbl7.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:aryf5l4snvle.evil.test": {
+      "indicator": "aryf5l4snvle.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:i5dkmnue6551.evil.test": {
+      "indicator": "i5dkmnue6551.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:icuy53pf6kls.evil.test": {
+      "indicator": "icuy53pf6kls.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:ik5icz6nlidd.evil.test": {
+      "indicator": "ik5icz6nlidd.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:nghxbe1ya3j1.evil.test": {
+      "indicator": "nghxbe1ya3j1.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:qhejc70a4yxj.evil.test": {
+      "indicator": "qhejc70a4yxj.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:uhqawcco3hlx.evil.test": {
+      "indicator": "uhqawcco3hlx.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:vo4puet2mokx.evil.test": {
+      "indicator": "vo4puet2mokx.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:w0qjkav9twrx.evil.test": {
+      "indicator": "w0qjkav9twrx.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:wjrlzmz40enl.evil.test": {
+      "indicator": "wjrlzmz40enl.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:wxk8tyvm04s1.evil.test": {
+      "indicator": "wxk8tyvm04s1.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    },
+    "domain:zkw24tyjrlzp.evil.test": {
+      "indicator": "zkw24tyjrlzp.evil.test",
+      "kind": "domain",
+      "status": "not_enriched",
+      "reason": "offline mode (no cache entry, no API key, or --offline set)"
+    }
+  }
+}

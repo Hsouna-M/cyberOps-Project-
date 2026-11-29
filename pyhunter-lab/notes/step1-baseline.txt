@@ -1,0 +1,18 @@
+utc_now: 2026-11-29T11:28:28Z
+--- tcpdump procs
+3988 tcpdump -U -i enp0s8 -w /evidence/capture.pcap
+--- capture file
+-rw-r--r-- 1 vagrant vagrant 1062 2026-11-29 11:23:27.058623132 +0000 /evidence/capture.pcap
+--- auth.log lines
+232 /var/log/auth.log
+--- failed password lines
+1
+--- iface
+enp0s8           UP             192.168.56.20/24 
+
+--- interpretation (added by Claude)
+- Baseline taken BEFORE any lab attack activity. Use start time = utc_now above.
+- Exactly one tcpdump process (PID 3988) is capturing on enp0s8.
+- capture.pcap is ~1 KB: only background traffic so far (the ping test etc.).
+- auth.log has 232 lines and 1 "Failed password" line at baseline; subtract these
+  when counting failures caused by the lab brute force.
